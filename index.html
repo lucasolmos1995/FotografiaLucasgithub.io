@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucas Olmos | Fotógrafo de Eventos</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    color:#fff;
+
+    background: linear-gradient(135deg, #0f172a 0%, #4c1d95 50%, #e11d48 100%);
+    background-attachment:fixed;
+}
+
+header{
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(10px);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:3em;
+}
+
+header p{
+    font-size:1.2em;
+}
+
+    .perfil{
+        width:180px;
+        height:180px;
+        border-radius:50%;
+        object-fit:cover;
+        object-position:center;
+        border:5px solid rgba(255,255,255,0.3);
+        box-shadow:
+            0 0 20px rgba(255,255,255,0.3),
+            0 0 40px rgba(225,29,72,0.4),
+            0 0 60px rgba(76,29,149,0.5);
+        margin-bottom:20px;
+        transition:0.4s;
+    }
+
+    .perfil:hover{
+        transform:scale(1.05);
+    }
+
+    header h3{
+        margin:0;
+        color:#e9d5ff;
+        font-weight:300;
+    }
+
+section{
+    padding:40px 20px;
+    max-width:1200px;
+    margin:30px auto;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(8px);
+    border-radius:20px;
+}
+    section p{
+        font-size:1.25em;
+        line-height:1.8;
+        color:#f3f4f6;
+    }
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+h3{
+    margin-top:40px;
+    margin-bottom:15px;
+}
+
+.carrusel{
+    display:flex;
+    gap:15px;
+    overflow-x:auto;
+    padding-bottom:15px;
+    scroll-behavior:smooth;
+}
+
+.carrusel img{
+    width:350px;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+    flex-shrink:0;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+    transition:transform 0.3s;
+}
+
+.carrusel img:hover{
+    transform:scale(1.03);
+}
+
+.carrusel::-webkit-scrollbar{
+    height:8px;
+}
+
+.carrusel::-webkit-scrollbar-thumb{
+    background:#888;
+    border-radius:10px;
+}
+
+.servicios{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.12);
+    border:1px solid rgba(255,255,255,0.15);
+    padding:20px;
+    border-radius:10px;
+    flex:1;
+    min-width:250px;
+    color:white;
+}
+
+.contacto{
+    text-align:center;
+}
+
+    .whatsapp-btn{
+        display:inline-block;
+        margin-top:20px;
+        padding:15px 25px;
+        background:#25D366;
+        color:white;
+        font-size:1.1em;
+        font-weight:bold;
+        text-decoration:none;
+        border-radius:50px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        transition:0.3s;
+    }
+
+    .whatsapp-btn:hover{
+        transform:scale(1.05);
+        background:#1ebe5d;
+    }
+
+footer{
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(10px);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <img src="F3DC2947-AD7E-4750-9554-3B6D97DA4D2E.png" alt="Lucas Olmos" class="perfil">
+
+        <h1>Lucas Olmos</h1>
+
+        <h3>Fotógrafo Profesional</h3>
+
+        <p>
+            📍 Valencia, España<br>
+            Bodas · Cumpleaños · Eventos Sociales · Fotografía Urbana
+        </p>
+
+    </header>
+
+<section>
+    <h2>Sobre mí</h2>
+    <p>
+        Fotógrafo especializado en eventos nocturnos, cumpleaños, bodas y celebraciones.
+        Busco capturar la energía, las luces y los momentos únicos de cada evento,
+        creando recuerdos con estilo profesional y cinematográfico.
+    </p>
+</section>
+
+<section>
+
+    <h2>Galería</h2>
+
+    <h3>💍 Bodas y Casamientos</h3>
+    <div class="carrusel">
+        <img src="IMG_6002.jpeg">
+        <img src="IMG_6004.jpeg">
+        <img src="IMG_6005.jpeg">
+        <img src="IMG_6006.jpeg">
+        <img src="IMG_6008.jpeg">
+        <img src="IMG_6023.jpeg">
+    </div>
+
+    <h3>🎂 Cumpleaños</h3>
+    <div class="carrusel">
+        <img src="IMG_6013.jpeg"">
+        <img src="IMG_6014.jpeg">
+        <img src="IMG_6015.jpeg">
+        <img src="IMG_6016.jpeg">
+        <img src="IMG_6017.jpeg">
+        <img src="IMG_6018.jpeg">
+        <img src="IMG_6019.jpeg">
+        <img src="IMG_6020.jpeg">
+        <img src="IMG_6021.jpeg">
+        <img src="IMG_6022.jpeg">
+        
+    </div>
+
+    <h3>🎉 Fiestas Nocturnas</h3>
+    <div class="carrusel">
+         <img src="IMG_6036.jpeg">
+        <img src="IMG_6038.jpeg">
+        <img src="IMG_6039.jpeg">
+        <img src="IMG_6040.jpeg">
+         <img src="IMG_6041.jpeg">
+    </div>
+
+    <h3>🙅‍♂️💁‍♀️ urbano</h3>
+    <div class="carrusel">
+        <img src="IMG_6033.jpeg">  
+        <img src="IMG_6032.jpeg">
+        <img src="IMG_6009.jpeg">
+        <img src="IMG_6010.jpeg">
+    
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Servicios</h2>
+
+    <div class="servicios">
+
+        <div class="card">
+            <h3>Eventos Sociales</h3>
+            <p>Cobertura completa de cumpleaños, fiestas y celebraciones privadas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bodas</h3>
+            <p>Fotografía artística y emocional para casamientos de día y noche.</p>
+        </div>
+
+        <div class="card">
+            <h3>Eventos Corporativos</h3>
+            <p>Imagen profesional para empresas, congresos y presentaciones.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contacto">
+
+    <h2>Contacto</h2>
+
+    <p>📱 España: +34 643 856 594</p>
+    <p>📧 lucasolmos1995@gmail.com</p>
+    <p>📍 Valencia, España</p>
+
+    <a href="https://wa.me/34643856594" class="whatsapp-btn" target="_blank">
+        💬 Contactar por WhatsApp
+    </a>
+
+</section>
+
+<footer>
+    © 2026 Lucas Olmos - Fotografía Profesional
+</footer>
+
+</body>
+</html>
